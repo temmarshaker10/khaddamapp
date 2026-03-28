@@ -1,0 +1,7 @@
+{
+  "name": "Remix: Khadam Service App",
+  "description": "A comprehensive home services platform including plumbing, painting, cleaning, and shifting with real-time AI support and booking tracking.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
